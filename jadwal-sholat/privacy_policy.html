@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebijakan Privasi - Jadwal Sholat & Widget</title>
+    <style>
+        :root {
+            --bg-color: #0B191E;
+            --card-bg: #132A32;
+            --text-primary: #F1F5F9;
+            --text-secondary: #94A3B8;
+            --accent-gold: #F59E0B;
+            --accent-emerald: #10B981;
+            --accent-cyan: #38BDF8;
+            --border-color: rgba(255, 255, 255, 0.1);
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 36px 32px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 24px;
+            margin-bottom: 28px;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.15);
+            color: var(--accent-emerald);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            border: 1px solid rgba(16, 185, 129, 0.3);
+        }
+        h1 {
+            font-size: 1.8rem;
+            color: #FFFFFF;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        h2 {
+            font-size: 1.3rem;
+            color: var(--accent-gold);
+            margin-top: 28px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        p {
+            color: #CBD5E1;
+            margin-bottom: 14px;
+            font-size: 0.96rem;
+        }
+        ul {
+            margin-left: 24px;
+            margin-bottom: 16px;
+            color: #CBD5E1;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        strong {
+            color: #FFFFFF;
+        }
+        .highlight-box {
+            background: rgba(56, 189, 248, 0.08);
+            border-left: 4px solid var(--accent-cyan);
+            padding: 16px;
+            border-radius: 8px;
+            margin: 18px 0;
+            color: #E2E8F0;
+            font-size: 0.92rem;
+        }
+        .footer {
+            margin-top: 36px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="badge">Kebijakan Privasi Resmi</div>
+            <h1>Jadwal Sholat & Widget</h1>
+            <p class="subtitle">Berlaku efektif sejak: 19 Oktober 2026 | Versi 1.0.3</p>
+        </div>
+
+        <div class="highlight-box">
+            <strong>Komitmen Privasi Utama:</strong> Aplikasi <em>Jadwal Sholat & Widget</em> menghormati privasi Anda sepenuhnya. Kami <strong>TIDAK PERNAH</strong> mengumpulkan, melacak, menjual, atau mentransfer data pribadi, riwayat lokasi, atau data sensor Anda ke server pihak ketiga mana pun.
+        </div>
+
+        <h2>1. Pengenalan</h2>
+        <p>Aplikasi <strong>Jadwal Sholat & Widget</strong> (selanjutnya disebut "Aplikasi") dikembangkan untuk membantu umat Muslim di seluruh dunia menjalankan ibadah sholat tepat waktu, mengetahui arah kiblat yang akurat, serta memantau jadwal sholat melalui widget layar utama Android.</p>
+
+        <h2>2. Data dan Izin yang Digunakan</h2>
+        <p>Aplikasi ini hanya meminta izin yang mutlak diperlukan untuk menjalankan fitur-fitur ibadahnya secara tepat:</p>
+        <ul>
+            <li><strong>Lokasi (ACCESS_COARSE_LOCATION & ACCESS_FINE_LOCATION):</strong> Digunakan secara lokal pada perangkat Anda untuk menghitung koordinat matahari setempat (waktu sholat akurat) dan menghitung sudut azimuth arah kiblat menuju Ka'bah di Makkah. Data lokasi <em>hanya diproses secara lokal pada memori ponsel (ephemeral)</em> dan tidak pernah disimpan atau dikirim ke server luar. Pengguna juga dapat memilih kota secara manual tanpa mengaktifkan izin GPS.</li>
+            <li><strong>Sensor Magnetometer & Akselerometer:</strong> Digunakan untuk fungsi Kompas Kiblat Cerdas dan Widget Kompas transparan agar dapat mendeteksi arah mata angin serta orientasi kiblat saat ponsel diputar.</li>
+            <li><strong>Alarm Tepat (SCHEDULE_EXACT_ALARM):</strong> Digunakan oleh sistem Android untuk membunyikan pengingat adhan dan notifikasi sholat tepat pada menit masuknya waktu sholat, bahkan saat perangkat dalam kondisi tidur (Doze Mode).</li>
+            <li><strong>Getaran (VIBRATE):</strong> Digunakan untuk memberikan umpan balik getaran lembut (haptic feedback) saat kompas berhasil tepat mengarah ke Ka'bah (toleransi &plusmn;3.5&deg;).</li>
+            <li><strong>Notifikasi (POST_NOTIFICATIONS):</strong> Digunakan untuk menampilkan spanduk pemberitahuan waktu sholat pada bilah status Android 13+.</li>
+            <li><strong>Layanan Foreground / Background (RECEIVE_BOOT_COMPLETED):</strong> Digunakan untuk menjadwalkan ulang alarm sholat secara otomatis setelah ponsel dihidupkan ulang (reboot).</li>
+        </ul>
+
+        <h2>3. Penyimpanan Data Lokal</h2>
+        <p>Aplikasi menyimpan preferensi pengaturan Anda (seperti pilihan kota, metode hisab Kemenag NU / Muhammadiyah / World API, jenis suara alarm yang dipilih, dan pilihan bahasa) secara lokal di penyimpanan internal perangkat Anda menggunakan <em>Android SharedPreferences / DataStore</em>. Data ini tidak dapat diakses oleh aplikasi lain dan akan terhapus otomatis jika Anda mencopot pemasangan (uninstall) aplikasi.</p>
+
+        <h2>4. Layanan dan API Pihak Ketiga</h2>
+        <p>Untuk kota-kota internasional di luar Indonesia, aplikasi dapat memanfaatkan endpoint publik <em>AlAdhan API</em> semata-mata untuk mengambil jadwal waktu sholat berdasarkan koordinat kota yang dipilih. Tidak ada data identitas pengguna, IMEI, nomor telepon, atau data pengenal perangkat apa pun yang dikirimkan dalam permintaan tersebut.</p>
+
+        <h2>5. Iklan dan Pelacak</h2>
+        <p>Aplikasi ini bebas dari pelacak analitik invasif (tanpa Google Analytics for Firebase, Facebook Pixel, Adjust, atau SDK iklan pihak ketiga yang mengumpulkan profil pengguna).</p>
+
+        <h2>6. Privasi Anak-Anak (COPPA & GDPR-K)</h2>
+        <p>Aplikasi kami dirancang untuk semua kalangan umur (termasuk keluarga dan anak-anak) dan mematuhi kebijakan Google Play Families Policy. Kami tidak mengumpulkan informasi identitas pribadi apa pun dari siapa pun, termasuk anak-anak di bawah umur 13 tahun.</p>
+
+        <h2>7. Perubahan pada Kebijakan Privasi</h2>
+        <p>Kami dapat memperbarui kebijakan privasi ini dari waktu ke waktu sesuai dengan pembaruan fitur aplikasi atau kebijakan Google Play Store. Perubahan akan segera tercermin pada dokumen ini dengan tanggal pembaruan yang diperbarui.</p>
+
+        <h2>8. Hubungi Kami</h2>
+        <p>Jika Anda memiliki pertanyaan, saran, atau masukan mengenai kebijakan privasi ini, Anda dapat menghubungi kami melalui:</p>
+        <ul>
+            <li>Email Dukungan: <strong>support@jadwalsholat.app</strong> (atau email pengembang Anda di Google Play Console)</li>
+            <li>Paket Aplikasi: <strong>com.jadwalsholat.widget</strong></li>
+        </ul>
+
+        <div class="footer">
+            &copy; 2026 Jadwal Sholat & Widget. Hak cipta dilindungi undang-undang.
+        </div>
+    </div>
+</body>
+</html>
