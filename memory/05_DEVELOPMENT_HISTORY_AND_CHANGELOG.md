@@ -105,3 +105,20 @@
     * Mencatat Fase 8 di `memory/05_DEVELOPMENT_HISTORY_AND_CHANGELOG.md`.
     * Membuat panduan verifikasi khusus `memory/08_PADDLE_MERCHANT_ONBOARDING_AND_VERIFICATION.md`.
     * Mendorong seluruh perubahan ke Git remote `origin` (`reka-saujana-falah`) dan `memory` (`Memory-Website-Company-Profile`).
+
+## Fase 9: Peluncuran & Penyempurnaan Dwibahasa (EN/ID) Global Prayer Times / Jadwal Sholat & Kiblat
+* **Instruksi Pengguna**:
+  * Menambahkan produk baru aplikasi jadwal sholat ke website company profile beserta halaman `privacy_policy.html` dan `terms_of_service.html` untuk Google Play Console.
+  * Evaluasi penyempurnaan dwibahasa (EN/ID):
+    1. Nama aplikasi & aset menyesuaikan bahasa (EN: `Global Prayer Times`, ID: `Jadwal Sholat & Kiblat`).
+    2. Menambahkan banner fitur khusus bahasa Inggris (`assets/images/jadwal-sholat-feature-en.jpg`) yang otomatis berganti mengikuti tab bahasa via `data-i18n-src`.
+    3. Menghilangkan nomor versi dan nama package di kedua bahasa.
+    4. Mengubah angka jumlah kota menjadi *ribuan kota* / *thousands of cities*.
+    5. Menghilangkan istilah `WGS-84`, `AMOLED`/`AOD`, dan `anti-delay`.
+    6. Menambahkan galeri 5 screenshot antarmuka aplikasi (`jadwal-sholat-scr-*.jpg`).
+    7. Menjadikan `jadwal-sholat/privacy_policy.html` dan `jadwal-sholat/terms_of_service.html` sepenuhnya dwibahasa (EN/ID) tersinkron dengan `localStorage.rsf_lang` (serta parameter `?lang=en|id`), menggunakan email resmi `admin@rekasaujanafalah.com`.
+* **Tindakan**:
+  * Menambahkan dukungan `data-i18n-src` dan `data-i18n-alt` pada `setLanguage()` di `assets/js/main.js` serta memperbarui seluruh kamus `en` dan `id` untuk produk ketiga.
+  * Memperbarui dropdown navigasi `navJadwalParent` dan section `#jadwal-sholat` di `index.html` (termasuk galeri 5 screenshot).
+  * Menulis ulang `jadwal-sholat/privacy_policy.html` dan `jadwal-sholat/terms_of_service.html` dengan switcher `EN | ID` dan email `admin@rekasaujanafalah.com`.
+  * Memperbarui `PROJECT_MEMORY.md` dan `memory/05_DEVELOPMENT_HISTORY_AND_CHANGELOG.md`, lalu mendorong ke `origin` dan `production`.

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Syarat dan Ketentuan - Jadwal Sholat & Widget</title>
+    <title>Terms of Service - Global Prayer Times</title>
     <style>
         :root {
             --bg-color: #0B191E;
@@ -12,18 +12,59 @@
             --text-secondary: #94A3B8;
             --accent-gold: #F59E0B;
             --accent-emerald: #10B981;
+            --accent-cyan: #38BDF8;
             --border-color: rgba(255, 255, 255, 0.1);
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
             background-color: var(--bg-color);
             color: var(--text-primary);
-            line-height: 1.6;
-            padding: 40px 20px;
+            line-height: 1.65;
+            padding: 32px 20px 48px;
+        }
+        .topbar {
+            max-width: 820px;
+            margin: 0 auto 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .back-link {
+            color: var(--accent-cyan);
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 500;
+        }
+        .back-link:hover { text-decoration: underline; }
+        .lang-switcher {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(15, 23, 42, 0.7);
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            padding: 3px;
+            gap: 4px;
+        }
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .lang-btn.active {
+            background: var(--accent-emerald);
+            color: #062119;
         }
         .container {
-            max-width: 800px;
+            max-width: 820px;
             margin: 0 auto;
             background: var(--card-bg);
             border: 1px solid var(--border-color);
@@ -31,38 +72,133 @@
             padding: 36px 32px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.4);
         }
-        h1 { font-size: 1.8rem; color: #FFF; margin-bottom: 8px; text-align: center; }
-        .subtitle { color: var(--text-secondary); text-align: center; margin-bottom: 24px; }
+        h1 { font-size: 1.85rem; color: #FFF; margin-bottom: 8px; text-align: center; }
+        .subtitle { color: var(--text-secondary); text-align: center; margin-bottom: 24px; font-size: 0.95rem; }
         h2 { font-size: 1.25rem; color: var(--accent-gold); margin-top: 24px; margin-bottom: 12px; }
         p { color: #CBD5E1; margin-bottom: 14px; font-size: 0.95rem; }
         ul { margin-left: 24px; margin-bottom: 16px; color: #CBD5E1; }
         li { margin-bottom: 8px; }
-        .footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--border-color); text-align: center; color: var(--text-secondary); font-size: 0.85rem; }
+        strong { color: #FFFFFF; }
+        a.email-link { color: var(--accent-cyan); text-decoration: none; }
+        a.email-link:hover { text-decoration: underline; }
+        .footer {
+            margin-top: 36px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Syarat & Ketentuan Penggunaan</h1>
-        <p class="subtitle">Terakhir Diperbarui: 19 Oktober 2026 | Jadwal Sholat & Widget</p>
-
-        <h2>1. Ketentuan Umum</h2>
-        <p>Dengan mengunduh, memasang, atau menggunakan aplikasi <strong>Jadwal Sholat & Widget</strong>, Anda menyetujui untuk terikat oleh Syarat dan Ketentuan ini. Jika Anda tidak menyetujui ketentuan ini, mohon untuk tidak menggunakan aplikasi.</p>
-
-        <h2>2. Penggunaan Layanan</h2>
-        <p>Aplikasi ini disediakan sebagai sarana penunjang ibadah harian umat Islam, mencakup penyampaian jadwal sholat hisab astronomis, arah kiblat, alarm pengingat sholat, dan widget beranda.</p>
-
-        <h2>3. Akurasi Jadwal dan Arah Kiblat</h2>
-        <p>Meskipun aplikasi ini menggunakan algoritma hisab astronomi teruji (Kemenag RI, Majelis Tarjih Muhammadiyah, dan badan astronomi dunia), akurasi arah kompas di perangkat ponsel sangat bergantung pada kalibrasi sensor magnetometer perangkat keras Anda serta bebasnya lingkungan dari interferensi elektromagnetik (misal: casing logam atau perangkat elektronik berdaya tinggi).</p>
-
-        <h2>4. Hak Kekayaan Intelektual</h2>
-        <p>Seluruh antarmuka, tata letak grafis, logo Ka'bah 3D, dan kode sumber aplikasi dilindungi hak cipta. Pengguna tidak diperkenankan mendekompilasi, merekayasa balik, atau menyalahgunakan aset aplikasi tanpa izin tertulis.</p>
-
-        <h2>5. Perubahan Ketentuan</h2>
-        <p>Kami berhak memperbarui syarat dan ketentuan ini sewaktu-waktu. Kelanjutan penggunaan aplikasi setelah pembaruan menandakan persetujuan Anda terhadap perubahan tersebut.</p>
-
-        <div class="footer">
-            &copy; 2026 Jadwal Sholat & Widget. Hak cipta dilindungi undang-undang.
+    <div class="topbar">
+        <a href="../index.html#jadwal-sholat" class="back-link" id="backLink">← Back to Website</a>
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="id">ID</button>
         </div>
     </div>
+
+    <div class="container">
+        <div id="content-en">
+            <h1>Terms of Service</h1>
+            <p class="subtitle">Last Updated: October 19, 2026 • Global Prayer Times • PT Reka Saujana Falah</p>
+
+            <h2>1. General Terms</h2>
+            <p>By downloading, installing, or using <strong>Global Prayer Times</strong> (developed by <strong>PT Reka Saujana Falah</strong>), you agree to be bound by these Terms of Service. If you do not agree with these terms, please discontinue using the App.</p>
+
+            <h2>2. Use of Services</h2>
+            <p>This App is provided as a daily worship companion for Muslims worldwide, offering astronomical prayer time schedules, Qibla direction guidance, prayer reminder alarms, and customizable home screen widgets.</p>
+
+            <h2>3. Prayer Times &amp; Qibla Accuracy</h2>
+            <p>While the App utilizes established astronomical calculation conventions worldwide (such as MWL, Umm Al-Qura, ISNA, Kemenag RI, Muhammadiyah, and more), compass accuracy on mobile devices depends on proper magnetometer calibration and keeping the device away from magnetic or electromagnetic interference (such as metal cases or strong electronics).</p>
+
+            <h2>4. Intellectual Property</h2>
+            <p>All user interfaces, graphic assets, branding, and source code within the App are protected by copyright owned by <strong>PT Reka Saujana Falah</strong>. You may not decompile, reverse engineer, redistribute, or misuse the App's assets without prior written permission.</p>
+
+            <h2>5. Changes to Terms</h2>
+            <p>We reserve the right to update these Terms of Service from time to time. Continued use of the App after any update constitutes acceptance of the revised terms.</p>
+
+            <h2>6. Contact Information</h2>
+            <p>For questions regarding these Terms of Service, please reach out to us at:</p>
+            <ul>
+                <li>Developer: <strong>PT Reka Saujana Falah</strong></li>
+                <li>Email: <a class="email-link" href="mailto:admin@rekasaujanafalah.com"><strong>admin@rekasaujanafalah.com</strong></a></li>
+            </ul>
+
+            <div class="footer">
+                &copy; 2026 PT Reka Saujana Falah — Global Prayer Times. All rights reserved.
+            </div>
+        </div>
+
+        <div id="content-id" style="display: none;">
+            <h1>Syarat &amp; Ketentuan Penggunaan</h1>
+            <p class="subtitle">Terakhir Diperbarui: 19 Oktober 2026 • Jadwal Sholat &amp; Kiblat • PT Reka Saujana Falah</p>
+
+            <h2>1. Ketentuan Umum</h2>
+            <p>Dengan mengunduh, memasang, atau menggunakan aplikasi <strong>Jadwal Sholat &amp; Kiblat</strong> (dikembangkan oleh <strong>PT Reka Saujana Falah</strong>), Anda menyetujui untuk terikat oleh Syarat dan Ketentuan ini. Jika Anda tidak menyetujui ketentuan ini, mohon untuk tidak menggunakan aplikasi.</p>
+
+            <h2>2. Penggunaan Layanan</h2>
+            <p>Aplikasi ini disediakan sebagai sarana penunjang ibadah harian umat Islam, mencakup penyampaian jadwal sholat hisab astronomis, arah kiblat, alarm pengingat sholat, dan widget beranda.</p>
+
+            <h2>3. Akurasi Jadwal dan Arah Kiblat</h2>
+            <p>Meskipun aplikasi ini menggunakan algoritma hisab astronomi teruji (Kemenag RI, Muhammadiyah, MWL, Umm Al-Qura, dan badan astronomi dunia), akurasi arah kompas di perangkat ponsel sangat bergantung pada kalibrasi sensor magnetometer perangkat keras Anda serta bebasnya lingkungan dari interferensi elektromagnetik (misalnya casing logam atau perangkat elektronik berdaya tinggi).</p>
+
+            <h2>4. Hak Kekayaan Intelektual</h2>
+            <p>Seluruh antarmuka, tata letak grafis, logo, dan kode sumber aplikasi dilindungi hak cipta milik <strong>PT Reka Saujana Falah</strong>. Pengguna tidak diperkenankan mendekompilasi, merekayasa balik, atau menyalahgunakan aset aplikasi tanpa izin tertulis.</p>
+
+            <h2>5. Perubahan Ketentuan</h2>
+            <p>Kami berhak memperbarui syarat dan ketentuan ini sewaktu-waktu. Kelanjutan penggunaan aplikasi setelah pembaruan menandakan persetujuan Anda terhadap perubahan tersebut.</p>
+
+            <h2>6. Informasi Kontak</h2>
+            <p>Jika Anda memiliki pertanyaan terkait Syarat dan Ketentuan ini, silakan hubungi kami melalui:</p>
+            <ul>
+                <li>Pengembang: <strong>PT Reka Saujana Falah</strong></li>
+                <li>Email: <a class="email-link" href="mailto:admin@rekasaujanafalah.com"><strong>admin@rekasaujanafalah.com</strong></a></li>
+            </ul>
+
+            <div class="footer">
+                &copy; 2026 PT Reka Saujana Falah — Jadwal Sholat &amp; Kiblat. Hak cipta dilindungi undang-undang.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const params = new URLSearchParams(window.location.search);
+            const urlLang = params.get('lang');
+            const storedLang = localStorage.getItem('rsf_lang');
+            const initialLang = (urlLang === 'id' || urlLang === 'en')
+                ? urlLang
+                : (storedLang === 'id' || storedLang === 'en' ? storedLang : 'en');
+
+            const contentEn = document.getElementById('content-en');
+            const contentId = document.getElementById('content-id');
+            const backLink = document.getElementById('backLink');
+            const buttons = document.querySelectorAll('.lang-btn');
+
+            function applyLang(lang) {
+                const isId = lang === 'id';
+                document.documentElement.lang = isId ? 'id' : 'en';
+                document.title = isId
+                    ? 'Syarat & Ketentuan - Jadwal Sholat & Kiblat'
+                    : 'Terms of Service - Global Prayer Times';
+                contentEn.style.display = isId ? 'none' : 'block';
+                contentId.style.display = isId ? 'block' : 'none';
+                backLink.textContent = isId ? '← Kembali ke Website' : '← Back to Website';
+                buttons.forEach(btn => {
+                    btn.classList.toggle('active', btn.getAttribute('data-lang') === (isId ? 'id' : 'en'));
+                });
+                localStorage.setItem('rsf_lang', isId ? 'id' : 'en');
+            }
+
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => applyLang(btn.getAttribute('data-lang')));
+            });
+
+            applyLang(initialLang);
+        })();
+    </script>
 </body>
 </html>

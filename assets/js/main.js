@@ -58,23 +58,37 @@ const translations = {
     navJadwalOverview: "Ringkasan & Fitur",
     navJadwalPrivacy: "Kebijakan Privasi (Play Console) ↗",
     navJadwalTerms: "Syarat & Ketentuan ↗",
-    jadwalTag: "100% GRATIS & BEBAS IKLAN • ANDROID 7.0+ • 34.500+ KOTA",
+    jadwalTag: "100% GRATIS & BEBAS IKLAN • ANDROID 7.0+ • RIBUAN KOTA",
     jadwalTitlePrefix: "Jadwal Sholat & Kiblat —",
-    jadwalTitleGradient: "Adzan, Kiblat WGS-84 & Widget",
-    jadwalDesc: "Pendamping ibadah harian modern yang bebas iklan dan bekerja offline di 34.514+ kota di 244 negara. Dilengkapi 22 metode hisab global, kompas kiblat geodesik WGS-84, alarm Adzan & Iqomah anti-delay, widget layar beranda transparan, Always-on Display (AOD), dan 15 bahasa.",
-    jadwalCardTitle: "Jadwal Sholat & Kiblat (v1.0.0)",
-    jadwalCardBody: "Dibangun tanpa iklan, tanpa akun, dan tanpa pelacakan data pribadi. Koordinat GPS hanya diproses langsung di perangkat Anda untuk akurasi jadwal sholat dan arah kiblat True North.",
+    jadwalTitleGradient: "Adzan, Kompas Kiblat & Widget",
+    jadwalDesc: "Pendamping ibadah harian modern yang bebas iklan dan bekerja offline di ribuan kota di seluruh dunia. Dilengkapi 22 metode hisab global, kompas kiblat akurat, alarm Adzan & Iqomah tepat waktu, widget layar beranda transparan, dan 15 bahasa.",
+    jadwalCardTitle: "Jadwal Sholat & Kiblat",
+    jadwalPlatformMeta: "Android 7.0+",
+    jadwalCardBody: "Dibangun tanpa iklan, tanpa akun, dan tanpa pelacakan data pribadi. Koordinat GPS hanya diproses langsung di perangkat Anda untuk akurasi jadwal sholat dan arah kiblat.",
+    jadwalFeatureImg: "assets/images/jadwal-sholat-feature.jpg",
+    jadwalFeatureAlt: "Banner Fitur Jadwal Sholat & Kiblat",
     btnJadwalPlayStore: "Google Play Store (Dalam Review)",
     btnJadwalPrivacy: "Kebijakan Privasi (Play Console) ↗",
     btnJadwalTerms: "Syarat & Ketentuan ↗",
-    jFeat1Title: "34.514+ Kota & 22 Metode Hisab",
-    jFeat1Desc: "Sinkronisasi Aladhan API otomatis dengan cadangan mesin USNO offline, mendukung Kemenag RI, Muhammadiyah, MWL, Umm Al-Qura, ISNA, MUIS, JAKIM, Diyanet, dan lainnya.",
-    jFeat2Title: "Kompas Kiblat WGS-84",
-    jFeat2Desc: "Formula elipsoidal Vincenty dengan kompensasi kemiringan dan koreksi deklinasi magnetik True North.",
-    jFeat3Title: "Adzan & Iqomah Anti-Delay",
-    jFeat3Desc: "Penjadwalan AlarmClock resmi dengan stream USAGE_ALARM, hitung mundur Iqomah kustom, dan Mode Senyap Masjid otomatis.",
-    jFeat4Title: "Widget, AOD & 15 Bahasa",
-    jFeat4Desc: "Widget transparan Full & Simple, Always-on Display AMOLED, serta dukungan 15 bahasa termasuk Arab, Urdu, dan Persia (RTL).",
+    jFeat1Title: "Ribuan Kota & 22 Metode Hisab",
+    jFeat1Desc: "Sinkronisasi Aladhan API otomatis dengan cadangan perhitungan astronomi offline, mendukung Kemenag RI, Muhammadiyah, MWL, Umm Al-Qura, ISNA, MUIS, JAKIM, Diyanet, dan lainnya.",
+    jFeat2Title: "Kompas Kiblat Presisi",
+    jFeat2Desc: "Kompas 2D & tampilan AR dengan kompensasi kemiringan serta koreksi deklinasi magnetik arah utara sejati (True North).",
+    jFeat3Title: "Adzan & Iqomah Tepat Waktu",
+    jFeat3Desc: "Penjadwalan alarm resmi dengan pilihan suara Takbir, Iqomah, Bedug, hingga Mode Senyap Masjid otomatis.",
+    jFeat4Title: "Widget Layar Beranda & 15 Bahasa",
+    jFeat4Desc: "Widget transparan lengkap maupun ringkas dengan 5 tema warna, kalender Hijriah, serta dukungan 15 bahasa termasuk Arab, Urdu, dan Persia (RTL).",
+    jScrHeading: "Tampilan Antarmuka Aplikasi",
+    jScr1Title: "1. Jadwal Sholat & Sunnah",
+    jScr1Desc: "Hitung mundur sholat berikutnya, pelacak sholat harian, waktu sunnah lengkap (Imsak, Syuruq, Dhuha, Tahajjud), dan doa sesudah adzan.",
+    jScr2Title: "2. Kompas Kiblat 2D & AR",
+    jScr2Desc: "Indikator sejajar Ka'bah dengan getaran lembut, tips kalibrasi sensor, dan jadwal Rashdul Qiblah global.",
+    jScr3Title: "3. Alarm Adzan & Iqomah",
+    jScr3Desc: "Pilihan suara pengingat, hitung mundur iqomah kustom per waktu sholat, serta mode senyap masjid otomatis.",
+    jScr4Title: "4. Kustomisasi Widget & Hijriah",
+    jScr4Desc: "Pilih 5 tema warna widget, atur waktu sholat yang tampil, serta penyesuaian tanggal Hijriah/Isbat.",
+    jScr5Title: "5. Widget Layar Beranda Multi-Kota",
+    jScr5Desc: "Widget meja masjid dengan jam kota dunia tambahan dan widget ringkas elegan di layar beranda.",
     raudhahTag: "WAKAF DIGITAL • 100% GRATIS & BEBAS IKLAN • TANPA LANGGANAN",
     raudhahTitlePrefix: "Raudhah —",
     raudhahTitleGradient: "Islamic Worship & Sacred Knowledge Companion",
@@ -370,27 +384,41 @@ const translations = {
     navRaudhahShowcase: "Raudhah Showcase",
     navRaudhahPlayStore: "Google Play Store (Android) ↗",
     navRaudhahMacPc: "macOS DMG & PC ($0 / Gift) ↗",
-    navJadwalParent: "Jadwal Sholat",
+    navJadwalParent: "Global Prayer Times",
     navJadwalOverview: "Overview & Features",
     navJadwalPrivacy: "Privacy Policy (Play Console) ↗",
     navJadwalTerms: "Terms of Service ↗",
-    jadwalTag: "100% FREE & AD-FREE • ANDROID 7.0+ • 34,500+ CITIES",
-    jadwalTitlePrefix: "Prayer Times & Qibla —",
-    jadwalTitleGradient: "Adzan, WGS-84 Qibla & Widget",
-    jadwalDesc: "Modern, ad-free, and offline-first daily worship companion covering 34,514+ cities across 244 countries. Features 22 global calculation methods, WGS-84 geodesic Qibla compass, anti-delay Adzan & Iqomah alarms, transparent home screen widgets, Always-on Display (AOD), and 15 languages.",
-    jadwalCardTitle: "Jadwal Sholat & Kiblat (v1.0.0)",
-    jadwalCardBody: "Built with zero ads, zero account requirements, and zero personal data tracking. GPS coordinates are processed strictly on-device for accurate prayer times and True North Qibla bearing.",
+    jadwalTag: "100% FREE & AD-FREE • ANDROID 7.0+ • THOUSANDS OF CITIES",
+    jadwalTitlePrefix: "Global Prayer Times —",
+    jadwalTitleGradient: "Adhan, Qibla Compass & Widgets",
+    jadwalDesc: "Modern, ad-free, and offline-first daily worship companion covering thousands of cities worldwide. Features 22 global calculation methods, accurate Qibla compass, reliable Adhan & Iqamah alarms, transparent home screen widgets, and 15 languages.",
+    jadwalCardTitle: "Global Prayer Times",
+    jadwalPlatformMeta: "Android 7.0+",
+    jadwalCardBody: "Built with zero ads, zero account requirements, and zero personal data tracking. GPS coordinates are processed strictly on-device for accurate prayer times and Qibla direction.",
+    jadwalFeatureImg: "assets/images/jadwal-sholat-feature-en.jpg",
+    jadwalFeatureAlt: "Global Prayer Times Feature Graphic",
     btnJadwalPlayStore: "Google Play Store (In Review)",
     btnJadwalPrivacy: "Privacy Policy (Play Console) ↗",
     btnJadwalTerms: "Terms of Service ↗",
-    jFeat1Title: "34,514+ Cities & 22 Methods",
-    jFeat1Desc: "Live Aladhan API sync with USNO offline fallback supporting Kemenag RI, Muhammadiyah, MWL, Umm Al-Qura, ISNA, MUIS, JAKIM, Diyanet, and more.",
-    jFeat2Title: "WGS-84 Qibla Compass",
-    jFeat2Desc: "Vincenty ellipsoidal bearing with tilt-independent sensor fusion and True North magnetic declination correction.",
-    jFeat3Title: "Anti-Delay Adzan & Iqomah",
-    jFeat3Desc: "Official AlarmClock scheduling with USAGE_ALARM audio stream, customizable Iqomah countdown, and automatic Mosque Silent Mode.",
-    jFeat4Title: "Widgets, AOD & 15 Languages",
-    jFeat4Desc: "Full & Simple transparent home widgets, AMOLED Always-on Display, and 15 languages including RTL Arabic, Urdu, and Persian.",
+    jFeat1Title: "Thousands of Cities & 22 Methods",
+    jFeat1Desc: "Live Aladhan API sync with offline astronomical fallback supporting MWL, Umm Al-Qura, ISNA, Kemenag RI, Muhammadiyah, MUIS, JAKIM, Diyanet, and more.",
+    jFeat2Title: "Precision Qibla Compass",
+    jFeat2Desc: "2D dial compass & AR Qibla view with tilt-independent sensor fusion and True North magnetic declination correction.",
+    jFeat3Title: "Adhan & Iqamah Alarms",
+    jFeat3Desc: "Official alarm scheduling with Takbir, Iqamah, Bedug, and Chime sound options, customizable Iqamah countdown, and automatic Mosque Silent Mode.",
+    jFeat4Title: "Home Widgets & 15 Languages",
+    jFeat4Desc: "Full & Compact transparent home screen widgets with 5 themes, Hijri calendar adjustment, and 15 languages including RTL Arabic, Urdu, and Persian.",
+    jScrHeading: "App Interface Preview",
+    jScr1Title: "1. Prayer & Sunnah Schedule",
+    jScr1Desc: "Live countdown to the next prayer, daily prayer tracker, Sunnah & extra times (Imsak, Sunrise, Dhuha, Tahajjud), and post-Adhan supplication.",
+    jScr2Title: "2. 2D & AR Qibla Compass",
+    jScr2Desc: "Kaaba alignment indicator with gentle haptic feedback, sensor calibration tips, and global Rashdul Qiblah dates.",
+    jScr3Title: "3. Adhan & Iqamah Alerts",
+    jScr3Desc: "Multiple prayer alert tones, customizable Iqamah countdown per prayer, and automatic silent mode at the mosque.",
+    jScr4Title: "4. Widget Themes & Hijri Sync",
+    jScr4Desc: "Choose from 5 widget themes, toggle visible prayer times, and fine-tune Hijri date / Isbat adjustment.",
+    jScr5Title: "5. Multi-City Home Widgets",
+    jScr5Desc: "Full-page Mosque Desk widget with world city clocks alongside a sleek compact home screen widget.",
     raudhahTag: "DIGITAL WAQF • 100% FREE & AD-FREE • NO SUBSCRIPTIONS",
     raudhahTitlePrefix: "Raudhah —",
     raudhahTitleGradient: "Islamic Worship & Sacred Knowledge Companion",
@@ -701,6 +729,24 @@ function setLanguage(lang) {
     const key = el.getAttribute('data-i18n-placeholder');
     if (dict[key]) {
       el.setAttribute('placeholder', dict[key]);
+    }
+  });
+
+  // Update localized image sources
+  const srcElements = document.querySelectorAll('[data-i18n-src]');
+  srcElements.forEach(el => {
+    const key = el.getAttribute('data-i18n-src');
+    if (dict[key]) {
+      el.setAttribute('src', dict[key]);
+    }
+  });
+
+  // Update localized image alt text
+  const altElements = document.querySelectorAll('[data-i18n-alt]');
+  altElements.forEach(el => {
+    const key = el.getAttribute('data-i18n-alt');
+    if (dict[key]) {
+      el.setAttribute('alt', dict[key]);
     }
   });
 

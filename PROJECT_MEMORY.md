@@ -197,6 +197,9 @@ Try our interactive live simulator:
 │   └── 08_PADDLE_MERCHANT_ONBOARDING_AND_VERIFICATION.md
 ├── raudhah/
 │   └── index.html              # Showcase & portal resmi Raudhah
+├── jadwal-sholat/              # Dokumen legal Play Console Global Prayer Times / Jadwal Sholat & Kiblat (EN/ID)
+│   ├── privacy_policy.html     # Kebijakan privasi dwibahasa (email: admin@rekasaujanafalah.com)
+│   └── terms_of_service.html   # Syarat & ketentuan dwibahasa (email: admin@rekasaujanafalah.com)
 ├── lumina/
 │   ├── index.html              # Showcase & Live simulator (URL: rekasaujanafalah.com/lumina)
 │   ├── demo.html               # Showcase & Live simulator (URL: rekasaujanafalah.com/lumina/demo.html)
@@ -227,8 +230,32 @@ Try our interactive live simulator:
         ├── luminatweak-storefront-4x3.jpg     # Cover 4:3 (sesuai Reply Tweet)
         ├── luminatweak-demo.gif               # Animasi rekaman simulator 16 frame
         ├── luminatweak-battery-power.png      # Mockup tab baterai Near-Zero
-        └── luminatweak-dashboard.png
+        ├── luminatweak-dashboard.png
+        ├── jadwal-sholat-icon.png             # Ikon Global Prayer Times / Jadwal Sholat & Kiblat
+        ├── jadwal-sholat-feature.jpg          # Banner fitur bahasa Indonesia
+        ├── jadwal-sholat-feature-en.jpg       # Banner fitur bahasa Inggris (Global Prayer Times)
+        ├── jadwal-sholat-scr-prayer.jpg       # Screenshot 1: Jadwal Sholat & Sunnah
+        ├── jadwal-sholat-scr-qibla.jpg        # Screenshot 2: Kompas Kiblat 2D & AR
+        ├── jadwal-sholat-scr-alarm.jpg        # Screenshot 3: Alarm Adzan & Iqomah
+        ├── jadwal-sholat-scr-widget-setup.jpg # Screenshot 4: Kustomisasi Widget & Hijriah
+        └── jadwal-sholat-scr-widgets.jpg      # Screenshot 5: Widget Layar Beranda Multi-Kota
 ```
+
+---
+
+## 🕌 7B. PRODUK KETIGA: GLOBAL PRAYER TIMES / JADWAL SHOLAT & KIBLAT (ANDROID)
+
+* **Nama Produk**:
+  * **English (default)**: `Global Prayer Times`
+  * **Bahasa Indonesia**: `Jadwal Sholat & Kiblat`
+* **Platform**: Android (`Android 7.0+`), 100% gratis, bebas iklan, tanpa akun, dan tanpa pelacakan data pribadi.
+* **Status Google Play Store**: Dalam proses rilis / review (`In Review`).
+* **URL Legal Publik (Play Console — Dwibahasa EN/ID, tersinkron `localStorage.rsf_lang`)**:
+  * Privacy Policy: `https://rekasaujanafalah.com/jadwal-sholat/privacy_policy.html`
+  * Terms of Service: `https://rekasaujanafalah.com/jadwal-sholat/terms_of_service.html`
+  * Email Dukungan: `admin@rekasaujanafalah.com`
+* **Kebijakan Konten Website**: Tidak mencantumkan nomor versi, nama package internal, istilah teknis `WGS-84`, `AMOLED`/`AOD`, maupun `anti-delay`; jumlah kota ditulis sebagai *ribuan kota* / *thousands of cities*.
+* **Aset Visual**: Banner fitur khusus EN (`jadwal-sholat-feature-en.jpg`) & ID (`jadwal-sholat-feature.jpg`) yang berganti otomatis lewat `data-i18n-src`, ikon resmi, serta 5 screenshot antarmuka asli di `#jadwal-sholat`.
 
 ---
 
